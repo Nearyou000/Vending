@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Vending.Api/Vending.Api.csproj" />
+  <Project Path="Vending.Core/Vending.Core.csproj" />
+  <Project Path="Vending.Data/Vending.Data.csproj" />
+  <Project Path="Vending.Desktop/Vending.Desktop.csproj" />
+</Solution>
